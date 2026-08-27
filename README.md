@@ -3,6 +3,8 @@
 A modern, responsive website for a tech services business built with React, TypeScript, and Tailwind CSS.
 
 ## 🌐 Live Demo
+## 🌐 Live Demo
+[https://techmedic-website.vercel.app](https://techmedic-website.vercel.app)
 
 ## 📸 Features
 
