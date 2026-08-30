@@ -70,27 +70,6 @@ pnpm build
 # or
 npm run build
 ```
-
-## 📁 Project Structure
-
-```
-src/
-├── app/
-│   ├── App.tsx                    # Main application component
-│   └── components/
-│       ├── figma/
-│       │   └── ImageWithFallback.tsx   # Image component with fallback
-│       └── ui/                         # shadcn/ui component library
-├── imports/
-│   └── TechMedic.png              # Logo and images
-├── styles/
-│   ├── globals.css                # Global styles
-│   ├── theme.css                  # Theme customization
-│   ├── tailwind.css               # Tailwind imports
-│   └── fonts.css                  # Font definitions
-└── main.tsx                        # React entry point
-```
-
 ## 🎨 Customization
 
 ### Change Business Details
